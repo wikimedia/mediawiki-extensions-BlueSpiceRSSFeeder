@@ -45,10 +45,6 @@
 	"ServiceWiringFiles": [
 		"includes/ServiceWiring.php"
 	],
-	"APIModules": {
-		"bs-rssfeeder-tasks": "BSApiTasksRSSFeeder",
-		"bs-rss-standards-pages-store": "ApiRSSStandardsPagesStore"
-	},
 	"MessagesDirs": {
 		"BlueSpiceRSSFeeder": [
 			"i18n"
@@ -66,8 +62,6 @@
 	"AutoloadClasses": {
 		"RSSCreator": "includes/RSSCreator.class.php",
 		"RSSItemCreator": "includes/RSSItemCreator.php",
-		"BSApiTasksRSSFeeder": "includes/api/BSApiTasksRSSFeeder.php",
-		"ApiRSSStandardsPagesStore": "includes/api/ApiRSSStandardsPagesStore.php",
 		"RSSAuthenticator": "includes/RSSAuthenticator.php"
 	},
 	"ResourceModules": {
