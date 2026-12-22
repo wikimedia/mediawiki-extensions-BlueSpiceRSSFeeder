@@ -1,8 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-rssstandards-title-rc": "نویاں تبدیلیاں"
+	"bs-rssstandards-title-rc": "نویاں تبدیلیاں",
+	"bs-rssfeeder-desc": "ہر ایکسٹینشن کیتے درست RSS ݙیوݨ آلی ایکسٹینشن، جیندے کول buildRss فنکشن ہے",
+	"rssfeeder": "RSS فیڈر",
+	"bs-rssfeeder-pagetext": "تساں ہیٹھ ݙتیاں RSS فیڈاں دی رکنیت گھن سڳدے وے:",
+	"bs-rssfeeder-recent-changes": "حالیہ تبدیلیاں",
+	"bs-rssfeeder-pages": "صفحہ",
+	"bs-rssfeeder-submit": "ݙیکھو",
+	"action-rssfeeder-viewspecialpage": "خاص صفحہ \"{{int:rssfeeder}}\" ݙیکھو",
+	"bs-rssstandards-desc": "وکھ وکھ اختیاراں تے مبنی RSS فیڈاں بݨیندی ہے",
+	"bs-rssstandards-desc-rc": "وکی وچ حالیہ تبدیلیاں دے جائزے نال فیڈ",
+	"bs-rssstandards-title-page": "صفحہ",
+	"bs-rssstandards-desc-page": "حالیہ تبدیلیاں دے جائزے نال فیڈ۔",
+	"bs-rssstandards-title-own": "اپݨیاں شرکتاں",
+	"bs-rssstandards-desc-own": "وکی وچ تُہاݙیاں اپݨیاں کیتیاں شرکتاں دے جائزے نال فیڈ۔",
+	"bs-rssstandards-title-cat": "کیٹیگری",
+	"bs-rssstandards-desc-cat": "کیٹیگری وچ حالیہ تبدیلیاں دے جائزے نال فیڈ۔",
+	"bs-rssstandards-title-watch": "نگرانی لسٹ",
+	"bs-rssstandards-desc-watch": "تُہاݙے نگرانی آلے صفحیاں دے جائزے نال فیڈ۔",
+	"bs-rssstandards-link-text-watch": "آخری {{PLURAL:$1|ݙینہ|$1 ݙینہاں}} دیاں حالیہ تبدیلیاں۔",
+	"bs-rssstandards-desc-ns": "ناں تھاں وچ حالیہ تبدیلیاں دے جائزے نال فیڈ۔",
+	"bs-rssstandards-changes-from": "تبدیلیاں {{GENDER:$1|وِچوں}}: $1",
+	"right-rssfeeder-viewspecialpage": "[[Special:RSSFeeder]] خاص صفحے تئیں رسائی",
+	"bs-rss-feeder-pref-url-whitelist": "URL اجازت لسٹ",
+	"bs-rss-feeder-pref-max-redirects": "اجازت آلے ری ڈائریکٹاں دی ودھ توں ودھ ڳݨتری",
+	"bs-rssfeeder-rcunique-checkbox": "نقل لکاؤ",
+	"bs-rss-feeder-pref-url-allow-help": "RSS فیڈ کیتے اجازت آلے URL جیڑھے ورتے ونڄ سڳدن",
+	"bs-rss-feeder-pref-max-redirects-help": "ری ڈائریکٹاں دی ڳݨتری جنہاں پچھوں ونڄݨے۔ صرف تݙاں ورتو جݙاں نشانہ URL بھروسے آلے ہوون"
 }
