@@ -30,5 +30,6 @@
 	"bs-rssstandards-desc-ns": "خوراک همراه یک نمای کلی از تغییرات اخیر یک فضای نام.",
 	"bs-rssstandards-changes-from": "تغییرات {{GENDER:$1|توسط}}: $1",
 	"bs-rssstandards-title-rc": "تغییرات اخیر",
-	"bs-rss-feeder-pref-url-whitelist": "فهرست سفید نشانی‌ها"
+	"bs-rss-feeder-pref-url-whitelist": "فهرست سفید نشانی‌ها",
+	"bs-rss-feeder-pref-max-redirects": "بیشینهٔ تعداد مجاز تغییرمسیرها"
 }
